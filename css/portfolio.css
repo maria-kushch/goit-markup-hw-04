@@ -38,29 +38,29 @@
   max-width: 1128px;
   margin: 72px auto 0;
   padding: 0;
+}
 
-  .project-card {
-    width: calc((100% - 2 * 24px) / 3);
-  }
+.project-card {
+  width: calc((100% - 2 * 24px) / 3);
+}
 
-  .project-card {
-    display: flex;
-    align-items: flex-start;
-    justify-content: flex-start;
-    flex-direction: column;
-    gap: 0;
-    width: 360px;
-    min-width: 288px;
-    max-width: 360px;
+.project-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 0;
+  width: 360px;
+  min-width: 288px;
+  max-width: 360px;
 
-    z-index: 1;
+  z-index: 1;
 
-    box-shadow:
-      0 2px 1px 0 rgba(46, 47, 66, 0.08),
-      0 1px 1px 0 rgba(46, 47, 66, 0.16),
-      0 1px 6px 0 rgba(46, 47, 66, 0.08);
-    transition: box-shadow 250ms ease-in-out;
-  }
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
+  transition: box-shadow 250ms ease-in-out;
 }
 
 .portfolio-block {
@@ -96,7 +96,7 @@
 
 .overlay-portfolio p {
   color: #f4f4fd;
-  margin: 40px 32px 164px 32px;
+  padding: 40px 32px;
 }
 
 .project-card:hover .overlay-portfolio {
@@ -106,4 +106,8 @@
 .portfolio-image {
   position: relative;
   overflow: hidden;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 8px rgba(46, 47, 66, 0.2);
 }
