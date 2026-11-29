@@ -65,6 +65,7 @@
 .container-header {
   display: flex;
   align-items: center;
+  justify-content: center;
   justify-content: flex-start;
   flex-direction: row;
 }
@@ -85,4 +86,21 @@
 
 .logo {
   margin-right: 76px;
+}
+
+.featuresnav {
+  position: relative;
+  color: #404bbf;
+}
+
+.featuresnav::after {
+  content: '';
+  position: absolute;
+  border-radius: 2px;
+  width: 65px;
+  height: 4px;
+  background-color: #404bbf;
+  left: 0;
+  top: 67px;
+  bottom: 1px;
 }

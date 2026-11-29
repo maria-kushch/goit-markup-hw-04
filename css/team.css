@@ -58,6 +58,10 @@
   border-radius: 0 0 4px 4px;
   width: 264px;
   width: 264px;
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
 }
 
 .containerteam {
@@ -69,10 +73,77 @@
   padding: 32px 16px;
 }
 
-.imagesteam {
+.teammateimg {
   display: block;
 }
 
 .container-team img {
   display: block;
+}
+
+.teaminst {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #f4f4fd;
+  background-color: #4d5ae5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.teamtwitter {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #f4f4fd;
+  background-color: #4d5ae5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.teamfacebook {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #f4f4fd;
+  background-color: #4d5ae5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.teamlinkedin {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #f4f4fd;
+  background-color: #4d5ae5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.teamsocials {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 24px;
+  margin-bottom: 6px;
+}
+
+.teaminst:hover,
+.teamtwitter:hover,
+.teamfacebook:hover,
+.teamlinkedin:hover {
+  background-color: #404bbf;
+}
+
+.teaminst:focus,
+.teamtwitter:focus,
+.teamfacebook:focus,
+.teamlinkedin:focus {
+  background-color: #404bbf;
 }
