@@ -10,6 +10,8 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  max-width: 1440px;
+  margin: 0 auto;
 }
 
 .h1-hero {
@@ -47,6 +49,8 @@
   cursor: pointer;
 
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+
+  transition: background-color 250ms ease-in-out;
 }
 
 .button-hero:hover,
