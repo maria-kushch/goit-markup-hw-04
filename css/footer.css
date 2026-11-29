@@ -1,0 +1,33 @@
+.footer {
+  background-color: #2e2f42;
+}
+
+.studio-white {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #f4f4fd;
+  text-decoration: none;
+}
+
+.footer p {
+  color: #f4f4fd;
+  max-width: 264px;
+}
+
+.footer {
+  padding: 100px 0;
+}
+
+.footer-block {
+  padding: 0 15px;
+  max-width: 264px;
+  margin-left: 156px;
+}
+
+.logo {
+  margin-bottom: 16px;
+}
