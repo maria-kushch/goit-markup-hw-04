@@ -81,39 +81,9 @@
   display: block;
 }
 
-.teaminst {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  color: #f4f4fd;
-  background-color: #4d5ae5;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.teamtwitter {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  color: #f4f4fd;
-  background-color: #4d5ae5;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.teamfacebook {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  color: #f4f4fd;
-  background-color: #4d5ae5;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
+.teaminst,
+.teamtwitter,
+.teamfacebook,
 .teamlinkedin {
   width: 40px;
   height: 40px;
@@ -123,6 +93,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: background-color 250ms ease-in-out;
 }
 
 .teamsocials {
