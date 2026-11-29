@@ -38,8 +38,8 @@
   color: #404bbf;
 }
 
-.address a:hover,
-.address a:focus {
+.li-address:hover,
+.li-address:focus {
   color: #404bbf;
 }
 
@@ -90,12 +90,12 @@
   margin-right: 76px;
 }
 
-.featuresnav {
+.li-nav.features {
   position: relative;
   color: #404bbf;
 }
 
-.featuresnav::after {
+.li-nav.features::after {
   content: '';
   position: absolute;
   border-radius: 2px;
@@ -103,6 +103,5 @@
   height: 4px;
   background-color: #404bbf;
   left: 0;
-  top: 67px;
-  bottom: 1px;
+  bottom: 0;
 }
